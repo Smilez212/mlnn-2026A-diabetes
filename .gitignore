@@ -1,0 +1,10 @@
+.gh/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+_inbox/
+_scratch/
+_notes/
+_reference/
+_deliverables/
